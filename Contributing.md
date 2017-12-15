@@ -40,7 +40,7 @@ The file structure will be as follows:
 Feel free to make subfolders in the `bin/` for assets, but just be
 aware that they should follow some sort of style and logical sense.
 
-#### Files and Naming
+## Files and Naming
 
 Files are to be given Upper Camel Case names.
 
@@ -48,12 +48,12 @@ Files are to be given Upper Camel Case names.
 >*Example*: MessageSystem.cpp  
 >**Note**: main.cpp/main.h is the only execption to this rule
 
-#### Classes Style
+## Classes Style
 
 Classes are going to be given Upper Camel Case.
 >*Example*: MessageSystem
 
-#### Variables and Methods
+## Variables and Methods
 
 Naming of class variables are to be given Underscore Lower Camel Case names.  
 >*Example*: Local Variable: `nameString`  
@@ -70,7 +70,7 @@ Naming for static and constants are to be given Upper Case.
 >*Example*: `STATICVAR`  
 >*Example*: `SOMETHING_CONST`
 
-#### Coding Style
+## Coding Style
 
 Please use the [Allman](https://en.wikipedia.org/wiki/Indent_style#Allman_style)
 Coding style conventions:
@@ -83,7 +83,7 @@ while (x == y)
 }
 ```
 
-#### Comment Style
+## Comment Style
 
 Comments are important so we know what functions are. Try if you can to use XML
 style comments, however because we are in a time limited contest, just single
@@ -107,7 +107,7 @@ bool setString(string s)
 }
 ```
 
-#### Commits
+## Commits
 
 Commit messages are important. It's a quick "here's what's up and what I did"
 without having to read through all the changes and figure out what happened.
@@ -116,7 +116,7 @@ the main changes in the commit were, and the rest of the message can be a bit
 more detailed. Paragraphs are not expected at all, just a little bit of
 information goes a long way.
 
-#### Branches
+## Branches
 
 Branching. One of the best features of Git. Please, please, please, branch
 using the format below. It will keep everything clean, and make sure the files
@@ -134,7 +134,7 @@ helps merge conflicts immensely.
 Sticking to proper branching a lot of things can go right.  
 >Default Branches are: master and develop
 
-#### Pull Requests
+## Pull Requests
 
 Pull requests are how changes are going to be merged into master.
 
@@ -144,7 +144,11 @@ When making a pull request, type out a message of what was changed overall,
 what was worked on, any bug issues (using Issues and labelling issue tags)
 that arose during development.
 
-#### Contributors
+## Issues
+
+Issues are key to any project, as playtesters are anyone using the system itself. You are playing with the engine more than anyone else and have an even better idea of what's going on then us. For issue contributing, please outline the steps to be taken to recreate the issues. Without being able to see the bug ourselves it's harder to debug the issues. Issues will be tagged for easy management, hotfixing, testing and cleanup accordingly.
+
+## Contributors
 
 Team members include:
 
