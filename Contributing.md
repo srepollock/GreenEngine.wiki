@@ -30,8 +30,9 @@ aware that they should follow some sort of style and logical sense.
 #### Files and Naming
 
 Files are to be given Upper Camel Case names.
->*Example*: MessageSystem.h
->*Example*: MessageSystem.cpp
+
+>*Example*: MessageSystem.h  
+>*Example*: MessageSystem.cpp  
 >**Note**: main.cpp/main.h is the only execption to this rule
 
 #### Classes Style
@@ -41,19 +42,19 @@ Classes are going to be given Upper Camel Case.
 
 #### Variables and Methods
 
-Naming of class variables are to be given Underscore Lower Camel Case names.
->*Example*: Local Variable: `nameString`
->*Example*: Global Variable: `g_nameString`
->*Example*: Class Variable: `nameString`
->*Example*: Local Pointer: `nameString_p`
->*Example*: Global Pointer: `g_nameString_p`
+Naming of class variables are to be given Underscore Lower Camel Case names.  
+>*Example*: Local Variable: `nameString`  
+>*Example*: Global Variable: `g_nameString`  
+>*Example*: Class Variable: `nameString`  
+>*Example*: Local Pointer: `nameString_p`  
+>*Example*: Global Pointer: `g_nameString_p`  
 >*Example*: Class Pointer: `nameString_p`
 
 Naming of methods/functions are to be given Upper Camel Case.
 >*Example*: SetString
 
 Naming for static and constants are to be given Upper Case.
->*Example*: `STATICVAR`
+>*Example*: `STATICVAR`  
 >*Example*: `SOMETHING_CONST`
 
 #### Coding Style
@@ -109,23 +110,22 @@ using the format below. It will keep everything clean, and make sure the files
 you are working on are not being touched by anyone else on the same branch. It
 helps merge conflicts immensely.
 
-* `feature/[typeOfFeature]`: Use `feature` branches for any new updates or
+* `feature/[typeOfFeature]`: Use `feature` branches for any new updates or changes being added to the project.
 
-changes being added to the project.
 >*Example*: `feature/fileSystem/objParser`
 
 * `hotfix/[issue number from Issues]`: Use `hotfix` as a fix for any issues fixes or hotfixes.
 
 >*Example*: `hotfix/151`
 
-Sticking to proper branching a lot of things can go right.
+Sticking to proper branching a lot of things can go right.  
 >Default Branches are: master and develop
 
 #### Pull Requests
 
 Pull requests are how changes are going to be merged into master.
-> **Please do not push to `master` directly as it can cause a lot of issues and
-we are only to push our final updates or releases to `master` branch**
+
+> **Please do not push to `master` directly as it can cause a lot of issues and we are only to push our final updates or releases to `master` branch**
 
 When making a pull request, type out a message of what was changed overall,
 what was worked on, any bug issues (using Issues and labelling issue tags)
