@@ -2,9 +2,8 @@
 
 This is where the credits for all the third-party resources we use will go. Libraries are documented separately in the libraries folder.
 
-## Template
-
-*author* - [*title*].(*source*)
+>Template  
+>*author* - [*title*].(*source*)
 
 ## 2D Graphics
 
