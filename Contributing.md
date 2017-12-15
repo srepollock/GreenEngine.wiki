@@ -3,6 +3,19 @@ Contributing is key in this project. Please email or label any issues are to be 
 and labelled accordingly, (see [Issues](#issues) for details).
 Please follow all rules listed, and issues can be resolved quickly.
 
+## Table of Contents
+* [File Structure](#file-structure)
+* [Files and Naming](#files-and-naming)
+* [Classes Style](#classes-style)
+* [Variables and Methods](#variables-and-methods)
+* [Coding Style](#coding-style)
+* [Comment Style](#comment-style)
+* [Commits](#commits)
+* [Branches](#branches)
+* [Pull Requests](#pull-requests)
+* [Issues](#issues)
+* [Contributors](#contributors)
+
 ## File Structure
 
 The file structure will be as follows:
